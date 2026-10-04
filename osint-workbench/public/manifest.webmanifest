@@ -1,0 +1,18 @@
+{
+  "name": "VeilTrace — Private OSINT Workbench",
+  "short_name": "VeilTrace",
+  "description": "Private OSINT workbench. No backend, no logs — investigations stay in the browser.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

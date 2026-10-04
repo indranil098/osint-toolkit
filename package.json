@@ -1,0 +1,12 @@
+{
+  "name": "osint-root",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "npm --prefix osint-workbench run dev",
+    "build": "npm --prefix osint-workbench run build",
+    "lint": "npm --prefix osint-workbench run lint",
+    "test": "npm --prefix osint-workbench run test",
+    "preview": "npm --prefix osint-workbench run preview"
+  }
+}
